@@ -35,6 +35,8 @@ def clf(t, v):
         if not gl:
             tx.append(at[i]); yx.append(ay[i])
     N = len(tx)
+    if N == 0:
+        return "insufficient_data", None
     P = [[0.0] * (N + 1) for _ in range(6)]
     for i in range(N):
         x = tx[i]; z = yx[i]
